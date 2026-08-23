@@ -223,7 +223,7 @@ if (customFood !== "") {
 const finishBtn = document.getElementById("finish");
 
 finishBtn.disabled = true;
-finishBtn.textContent = "Sending... 💌";
+finishBtn.textContent = "Confirming your date... ❤️";
 
 emailjs.send(
   "service_xto8xee",
