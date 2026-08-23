@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Dr. Sahab ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone" id="phone">
+
+  <!-- PAGE 1 -->
+  <section class="page active" id="page1">
+
+    <div class="badge">👑 For Shuchita Kaushik</div>
+
+    <div class="dog">❤️</div>
+
+    <h1>Dr. Sahab</h1>
+
+    <div class="divider"></div>
+
+    <p class="question">Would you go on a date with me?</p>
+
+    <div class="actions">
+
+      <button class="btn yes" id="yesBtn">
+        Yes (Accept Invitation) ❤️
+      </button>
+
+      <button class="btn no" id="noBtn">
+        No 🙈
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- PAGE 2 -->
+  <section class="page" id="page2">
+
+    <h2>When are you free?</h2>
+    <p class="sub">Pick the perfect day & time ✨</p>
+
+    <label>Select Date</label>
+    <input type="date" id="date">
+
+    <label>Select Time</label>
+    <select id="time">
+      <option value="">Choose time</option>
+      <option>10:00 AM</option>
+      <option>11:30 AM</option>
+      <option>01:00 PM</option>
+      <option>03:00 PM</option>
+      <option>05:00 PM</option>
+      <option>07:00 PM</option>
+      <option>08:30 PM</option>
+    </select>
+
+    <button class="next" id="next2">Continue →</button>
+
+  </section>
+
+  <!-- PAGE 3 -->
+  <section class="page" id="page3">
+
+    <h2>Choose the Venue</h2>
+    <p class="sub">Where shall we go? 💜</p>
+
+    <div class="venue card" data="Rohtak">📍 Rohtak</div>
+    <div class="venue card" data="Charkhi Dadri">🌾 Charkhi Dadri</div>
+    <div class="venue card" data="Mahendergarh">🏞 Mahendergarh</div>
+
+    <button class="next" id="next3">Continue →</button>
+
+  </section>
+
+  <!-- PAGE 4 -->
+  <section class="page" id="page4">
+
+    <h2>What's on the Menu?</h2>
+    <p class="sub">Choose everything you'd love to eat 🍽</p>
+
+    <div class="grid">
+
+        <div class="food card" data="Pizza">
+        <div class="foodIcon">🍕</div>
+        <div class="foodName">Pizza</div>
+      </div>
+
+      <div class="food card" data="Burger">
+        <div class="foodIcon">🍔</div>
+        <div class="foodName">Burger</div>
+      </div>
+
+      <div class="food card" data="Sandwich">
+        <div class="foodIcon">🥪</div>
+        <div class="foodName">Sandwich</div>
+      </div>
+
+      <div class="food card" data="Ghewar">
+        <div class="foodIcon">🍯</div>
+        <div class="foodName">Ghewar</div>
+      </div>
+
+      <div class="food card" data="Chhole Bhature">
+        <div class="foodIcon">🥘</div>
+        <div class="foodName">Chhole Bhature</div>
+      </div>
+
+      <div class="food card" data="Pav Bhaji">
+        <div class="foodIcon">🍛</div>
+        <div class="foodName">Pav Bhaji</div>
+      </div>
+
+      <div class="food card" data="Dosa">
+        <div class="foodIcon">🥞</div>
+        <div class="foodName">Dosa</div>
+      </div>
+
+      <div class="food card" data="Raj Kachori">
+        <div class="foodIcon">🥗</div>
+        <div class="foodName">Raj Kachori</div>
+      </div>
+    
+    </div>
+      <div class="otherBox" id="otherBox">
+  <label>Specify your favourite</label>
+  <input
+    type="text"
+    id="otherFood"
+    placeholder="Type your favourite food...">
+</div>
+
+    <button class="next" id="finish">Confirm Date ❤️</button>
+
+  </section>
+
+  <!-- PAGE 5 -->
+  <section class="page" id="page5">
+
+    <div class="heart">💖</div>
+
+    <h2>Your Date is Confirmed!</h2>
+
+    <div class="summary">
+
+      <div><span>Date</span><b id="sDate"></b></div>
+      <div><span>Time</span><b id="sTime"></b></div>
+      <div><span>Venue</span><b id="sVenue"></b></div>
+
+      <div class="menuTitle">Menu</div>
+
+      <div id="sMenu" class="chips"></div>
+
+    </div>
+
+    <p class="finalText">
+      Looking forward to meeting you, Dr. Sahab ❤️
+    </p>
+
+  </section>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
